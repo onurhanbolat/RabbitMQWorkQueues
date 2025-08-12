@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36401.2 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WorkQueues.NewTask", "WorkQueues.NewTask\WorkQueues.NewTask.csproj", "{4086F174-DA70-45B9-8887-6517605E8667}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WorkQueues.Worker", "WorkQueues.Worker\WorkQueues.Worker.csproj", "{ED42414D-BEFB-460A-86E9-D77905B2498F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{4086F174-DA70-45B9-8887-6517605E8667}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4086F174-DA70-45B9-8887-6517605E8667}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4086F174-DA70-45B9-8887-6517605E8667}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4086F174-DA70-45B9-8887-6517605E8667}.Release|Any CPU.Build.0 = Release|Any CPU
+		{ED42414D-BEFB-460A-86E9-D77905B2498F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{ED42414D-BEFB-460A-86E9-D77905B2498F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{ED42414D-BEFB-460A-86E9-D77905B2498F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{ED42414D-BEFB-460A-86E9-D77905B2498F}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {40B45584-26C4-4933-9052-53A57A9721F0}
+	EndGlobalSection
+EndGlobal
